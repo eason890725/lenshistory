@@ -9005,7 +9005,7 @@
     "image_url": "/images/products/sigma/50mm-f1-4-dg-hsm-art.webp",
     "specialElements": "3 SLD, 1 Aspherical",
     "coatings": "Super Multi-Layer Coating",
-    "releaseMonth": 1
+    "releaseMonth": 4
   },
   {
     "brand": "Sony",
@@ -9589,7 +9589,7 @@
     ],
     "sensorFormat": "Full Frame",
     "image_url": "/images/products/sigma/70mm-f2-8-dg-macro-art.webp",
-    "releaseMonth": 2
+    "releaseMonth": 5
   },
   {
     "brand": "Samyang",
@@ -24313,7 +24313,7 @@
     "brand": "Leica",
     "modelName": "Leica Summilux-SL 50 f/1.4 ASPH.",
     "gearType": "LENS",
-    "releaseYear": 2015,
+    "releaseYear": 2016,
     "sensorFormat": "Full Frame",
     "mounts": [
       {
@@ -24327,7 +24327,7 @@
     "apertureMax": 1.4,
     "hasApertureRing": false,
     "image_url": "/images/products/leica/leica-summilux-sl-50-f1-4-asph.webp",
-    "releaseMonth": 10,
+    "releaseMonth": 9,
     "weightGrams": 1065,
     "dimensions": "Ø88 x 124 mm",
     "minAperture": "22",
@@ -26438,7 +26438,7 @@
     "specialElements": "1 SLD, 2 Aspherical",
     "hasApertureRing": false,
     "hasCustomButton": false,
-    "releaseMonth": 9,
+    "releaseMonth": 11,
     "retailPrice": 12000,
     "retailPriceDate": "2026-11"
   },
@@ -26852,7 +26852,7 @@
     ],
     "image_url": "/images/products/sigma/sigma-fp.webp",
     "videoColorDepth": "12-bit (CinemaDNG RAW)",
-    "releaseMonth": 7,
+    "releaseMonth": 10,
     "evfMagnification": "None",
     "logSupport": "None",
     "afRange": "EV -5 to 18"
@@ -27205,7 +27205,7 @@
     "hasOIS": false,
     "hasApertureRing": false,
     "hasWeatherSeal": false,
-    "releaseMonth": 1
+    "releaseMonth": 2
   },
   {
     "id": "tamron-14-150mm-f3-5-5-8-di-iii-c001",
@@ -62379,7 +62379,7 @@
     "cardSlots": "1x microSD/microSDHC/microSDXC",
     "ports": "micro USB, micro HDMI",
     "hasIBIS": false,
-    "releaseMonth": 1,
+    "releaseMonth": 9,
     "afTargets": "None",
     "launchPrice": 18000
   },
@@ -70984,8 +70984,8 @@
     "modelName": "Zeiss ZX1",
     "gearType": "CAMERA_BODY",
     "officialUrl": "https://www.dpreview.com/products/zeiss/compacts/zeiss_zx1/specifications",
-    "releaseYear": 2018,
-    "releaseMonth": 9,
+    "releaseYear": 2020,
+    "releaseMonth": 10,
     "fixedLens": "35mm F2",
     "sensorFormat": "Full Frame",
     "megapixels": "37.4MP",
@@ -71011,7 +71011,7 @@
     "gearType": "CAMERA_BODY",
     "officialUrl": "https://www.sigma-global.com/en/cameras/dp1-merrill/",
     "releaseYear": 2012,
-    "releaseMonth": 2,
+    "releaseMonth": 8,
     "fixedLens": "19mm F2.8 (28mm equiv.)",
     "sensorFormat": "APS-C",
     "megapixels": "46MP",
@@ -71037,7 +71037,7 @@
     "gearType": "CAMERA_BODY",
     "officialUrl": "https://www.sigma-global.com/en/cameras/dp2-merrill/",
     "releaseYear": 2012,
-    "releaseMonth": 2,
+    "releaseMonth": 6,
     "fixedLens": "30mm F2.8 (45mm equiv.)",
     "sensorFormat": "APS-C",
     "megapixels": "46MP",
@@ -71089,7 +71089,7 @@
     "gearType": "CAMERA_BODY",
     "officialUrl": "https://www.sigma-global.com/en/cameras/dp0-quattro/",
     "releaseYear": 2015,
-    "releaseMonth": 2,
+    "releaseMonth": 6,
     "fixedLens": "14mm F4 (21mm equiv.)",
     "sensorFormat": "APS-C",
     "megapixels": "29MP",
@@ -76691,7 +76691,7 @@
     ],
     "officialUrl": "https://www.sigma-global.com/en/cameras/sd-quattro/",
     "releaseYear": 2016,
-    "releaseMonth": 2,
+    "releaseMonth": 6,
     "megapixels": "29.5MP",
     "sensorType": "Foveon X3 Direct Image Sensor (CMOS)",
     "processor": "Dual TRUE III",
@@ -76724,7 +76724,7 @@
     ],
     "officialUrl": "https://www.sigma-global.com/en/cameras/sd-quattro-h/",
     "releaseYear": 2016,
-    "releaseMonth": 2,
+    "releaseMonth": 12,
     "megapixels": "38.6MP",
     "sensorType": "Foveon X3 Direct Image Sensor (CMOS)",
     "processor": "Dual TRUE III",
