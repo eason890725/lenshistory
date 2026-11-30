@@ -9742,7 +9742,7 @@
     "launchPrice": 15000,
     "apertureMax": 1.4,
     "filterSizeMm": 77,
-    "weightGrams": 750,
+    "weightGrams": 735,
     "maxMagnification": "0x",
     "hasOIS": false,
     "hasWeatherSeal": false,
@@ -24865,7 +24865,7 @@
     "focalLengthMaxMm": 23,
     "apertureMax": 2,
     "opticalDesign": "9 elements in 6 groups",
-    "closeFocus": "0.3m",
+    "closeFocus": "0.35m",
     "motorType": "Stepping Motor",
     "hasOIS": false,
     "filterSizeMm": 52,
@@ -33326,7 +33326,7 @@
     "maxMagnification": "0.15x",
     "filterSizeMm": 67,
     "dimensions": "Ø80 x 107.2 mm",
-    "weightGrams": 597,
+    "weightGrams": 602,
     "mounts": [
       {
         "mount": {
@@ -35929,7 +35929,7 @@
     "closeFocus": "0.9m",
     "filterSizeMm": 62,
     "dimensions": "Ø65 x 102.9 mm",
-    "weightGrams": 469,
+    "weightGrams": 439,
     "mounts": [
       {
         "mount": {
@@ -42476,7 +42476,7 @@
     "closeFocus": "0.8m",
     "filterSizeMm": 46,
     "dimensions": "Ø52 x 33 mm",
-    "weightGrams": 190,
+    "weightGrams": 105,
     "image_url": "/images/products/leica/leica-summarit-m-50-f2-4.webp",
     "motorType": "Manual focus",
     "hasOIS": false,
@@ -43664,7 +43664,7 @@
     "closeFocus": "0.474m",
     "maxMagnification": "2x",
     "dimensions": "Ø30 x 470 mm",
-    "weightGrams": 760,
+    "weightGrams": 712,
     "hasApertureRing": true,
     "motorType": "Manual focus",
     "sensorFormat": "APS-C",
@@ -44383,8 +44383,8 @@
     "apertureMax": 2.8,
     "opticalDesign": "13 elements in 9 groups",
     "closeFocus": "0.2m",
-    "filterSizeMm": 82,
-    "weightGrams": 562,
+    "filterSizeMm": 0,
+    "weightGrams": 510,
     "motorType": "Manual focus",
     "sensorFormat": "Full Frame",
     "mounts": [
@@ -44725,7 +44725,7 @@
     "opticalDesign": "12 elements in 11 groups",
     "specialElements": "HRI, ED",
     "closeFocus": "0.3m",
-    "filterSizeMm": 67,
+    "filterSizeMm": 72,
     "weightGrams": 460,
     "motorType": "Manual focus",
     "sensorFormat": "Full Frame",
