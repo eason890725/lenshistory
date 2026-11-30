@@ -7518,7 +7518,7 @@
     "brand": "Sigma",
     "modelName": "Sigma 28mm F1.4 DG HSM | Art",
     "gearType": "LENS",
-    "releaseYear": 2018,
+    "releaseYear": 2019,
     "launchPrice": 35500,
     "apertureMax": 1.4,
     "filterSizeMm": 77,
@@ -7570,7 +7570,7 @@
     ],
     "sensorFormat": "Full Frame",
     "image_url": "/images/products/sigma/28mm-f1-4-dg-hsm-art.webp",
-    "releaseMonth": 9
+    "releaseMonth": 1
   },
   {
     "brand": "Viltrox",
@@ -8525,7 +8525,7 @@
     "sensorFormat": "Full Frame",
     "image_url": "/images/products/sigma/40mm-f1-4-dg-hsm-art.webp",
     "coatings": "Super Multi-Layer Coating, Water and Oil-Repellent Coating",
-    "releaseMonth": 9,
+    "releaseMonth": 11,
     "specialElements": "3 FLD, 3 SLD, 1 Aspherical"
   },
   {
@@ -10804,7 +10804,7 @@
     "image_url": "/images/products/sigma/105mm-f1-4-dg-hsm-art.webp",
     "specialElements": "3 FLD, 2 SLD, 1 Aspherical",
     "coatings": "Super Multi-Layer Coating, Water and Oil-Repellent Coating",
-    "releaseMonth": 2
+    "releaseMonth": 5
   },
   {
     "brand": "Sigma",
@@ -10957,7 +10957,7 @@
     "sensorFormat": "Full Frame",
     "image_url": "/images/products/sigma/135mm-f1-8-dg-hsm-art.webp",
     "coatings": "Super Multi-Layer Coating, Water and Oil-Repellent Coating",
-    "releaseMonth": 2,
+    "releaseMonth": 3,
     "specialElements": "2 FLD, 2 SLD"
   },
   {
@@ -71115,7 +71115,7 @@
     "gearType": "CAMERA_BODY",
     "officialUrl": "https://www.sigma-global.com/en/cameras/dp1-quattro/",
     "releaseYear": 2014,
-    "releaseMonth": 2,
+    "releaseMonth": 9,
     "fixedLens": "19mm F2.8 (28mm equiv.)",
     "sensorFormat": "APS-C",
     "megapixels": "29MP",
@@ -71141,7 +71141,7 @@
     "gearType": "CAMERA_BODY",
     "officialUrl": "https://www.sigma-global.com/en/cameras/dp2-quattro/",
     "releaseYear": 2014,
-    "releaseMonth": 2,
+    "releaseMonth": 6,
     "fixedLens": "30mm F2.8 (45mm equiv.)",
     "sensorFormat": "APS-C",
     "megapixels": "29MP",
@@ -71166,7 +71166,7 @@
     "modelName": "Sigma dp3 Quattro",
     "gearType": "CAMERA_BODY",
     "officialUrl": "https://www.sigma-global.com/en/cameras/dp3-quattro/",
-    "releaseYear": 2014,
+    "releaseYear": 2015,
     "releaseMonth": 2,
     "fixedLens": "50mm F2.8 (75mm equiv.)",
     "sensorFormat": "APS-C",
