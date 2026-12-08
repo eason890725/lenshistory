@@ -1221,7 +1221,7 @@
     "burstSpeed": "11fps",
     "ibisRating": "5.0 stops",
     "evfResolution": "2.36M-dot OLED",
-    "evfMagnification": "1.07x (0.70x 35mm equiv.)",
+    "evfMagnification": "0.70x",
     "lcdSpec": "3.0-inch 1.04M-dot vari-angle touch",
     "cardSlots": "1x SD (UHS-I/II)",
     "batterySpec": "NP-FZ100 (570 shots CIPA)",
@@ -1274,7 +1274,7 @@
     "ibisRating": "5.0 stops",
     "afPoints": "425 phase-detect points + 425 contrast-detect points",
     "evfResolution": "2.36M-dot",
-    "evfMagnification": "1.07x (0.70x 35mm equiv.)",
+    "evfMagnification": "0.70x",
     "lcdSpec": "3.0-inch 0.92M-dot",
     "batterySpec": "NP-FZ100 (810 shots CIPA)",
     "ports": "micro USB, micro HDMI, mic, headphone",
@@ -1328,7 +1328,7 @@
     "ibisRating": "5.0 stops",
     "afPoints": "425 phase-detect points + 169 contrast-detect points",
     "evfResolution": "2.36M-dot",
-    "evfMagnification": "1.07x (0.70x 35mm equiv.)",
+    "evfMagnification": "0.70x",
     "lcdSpec": "3.0-inch 0.92M-dot tilting touch",
     "batterySpec": "NP-FW50 (350 shots CIPA)",
     "ports": "micro USB, micro HDMI, mic",
@@ -1377,7 +1377,7 @@
     "hasIBIS": false,
     "afPoints": "425 phase-detect points + 425 contrast-detect points",
     "evfResolution": "2.36M-dot",
-    "evfMagnification": "1.07x (0.70x 35mm equiv.)",
+    "evfMagnification": "0.70x",
     "lcdSpec": "3.0-inch 0.92M-dot tilting touch",
     "batterySpec": "NP-FW50 (410 shots CIPA)",
     "ports": "micro USB, micro HDMI, mic",
@@ -1430,7 +1430,7 @@
     "hasIBIS": false,
     "afPoints": "425 phase-detect points + 169 contrast-detect points",
     "evfResolution": "2.36M-dot",
-    "evfMagnification": "1.07x (0.70x 35mm equiv.)",
+    "evfMagnification": "0.70x",
     "lcdSpec": "3.0-inch 0.92M-dot tilting",
     "batterySpec": "NP-FW50 (400 shots CIPA)",
     "ports": "micro USB, micro HDMI, mic",
@@ -1480,7 +1480,7 @@
     "hasIBIS": false,
     "afPoints": "425 phase-detect points + 425 contrast-detect points",
     "evfResolution": "1.44M-dot",
-    "evfMagnification": "1.07x (0.70x 35mm equiv.)",
+    "evfMagnification": "0.70x",
     "lcdSpec": "3.0-inch 0.92M-dot tilting touch",
     "batterySpec": "NP-FW50 (420 shots CIPA)",
     "ports": "micro USB, micro HDMI, mic",
@@ -1530,7 +1530,7 @@
     "hasIBIS": false,
     "afPoints": "179 phase-detect points + 25 contrast-detect points",
     "evfResolution": "1.44M-dot",
-    "evfMagnification": "1.07x (0.70x 35mm equiv.)",
+    "evfMagnification": "0.70x",
     "lcdSpec": "3.0-inch 0.92M-dot tilting",
     "batterySpec": "NP-FW50 (360 shots CIPA)",
     "ports": "micro USB, micro HDMI",
@@ -2020,7 +2020,7 @@
     "hasWeatherSeal": true,
     "releaseMonth": 1,
     "sensorType": "CMOS",
-    "evfMagnification": "1.16x",
+    "evfMagnification": "0.77x",
     "afPoints": "49 points",
     "dimensions": "129 x 89.8 x 46.7 mm",
     "logSupport": "None"
@@ -3475,7 +3475,7 @@
     "officialUrl": "https://tw.canon/zh_TW/consumer/eos-r7/body/product",
     "logSupport": "Canon Log 3",
     "hasIBIS": true,
-    "evfMagnification": "1.15x",
+    "evfMagnification": "0.72x",
     "cardSlots": "2x SD (UHS-II)",
     "ports": "USB-C (USB 3.2 Gen 2), micro HDMI (Type D), mic, headphone, E3 remote",
     "hasWeatherSeal": true,
@@ -3529,7 +3529,7 @@
     ],
     "officialUrl": "https://tw.canon/zh_TW/consumer/eos-r10/body/product",
     "hasIBIS": false,
-    "evfMagnification": "0.95x",
+    "evfMagnification": "0.59x",
     "cardSlots": "1x SD (UHS-II)",
     "ports": "USB-C (USB 2.0), micro HDMI (Type D), mic, E3 remote",
     "hasWeatherSeal": false,
@@ -3582,7 +3582,7 @@
     ],
     "officialUrl": "https://tw.canon/zh_TW/consumer/eos-r50/body/product",
     "hasIBIS": false,
-    "evfMagnification": "0.95x",
+    "evfMagnification": "0.59x",
     "cardSlots": "1x SD (UHS-I)",
     "ports": "USB-C (USB 2.0), micro HDMI (Type D), mic, E3 remote",
     "releaseMonth": 2,
@@ -3635,7 +3635,7 @@
     "hasIBIS": false,
     "cardSlots": "1x SD (UHS-I)",
     "ports": "USB-C (USB 2.0), micro HDMI (Type D), mic, E3 remote",
-    "evfMagnification": "0.95x",
+    "evfMagnification": "0.59x",
     "releaseMonth": 5,
     "videoColorDepth": "8-bit 4:2:0",
     "afRange": "EV -4 to 20"
@@ -4103,7 +4103,7 @@
       }
     ],
     "officialUrl": "https://imaging.nikon.com/imaging/lineup/mirrorless/z_fc/",
-    "evfMagnification": "1.02x",
+    "evfMagnification": "0.68x",
     "lcdSpec": "3.0-inch 1.04M-dot vari-angle touch",
     "cardSlots": "1x SD / SDHC / SDXC (UHS-I)",
     "batterySpec": "EN-EL25 (310 shots VF / 360 shots LCD, CIPA)",
@@ -4138,7 +4138,7 @@
     "afTargets": "Human, Animal",
     "videoColorDepth": "8-bit",
     "afRange": "EV -4 to 19 (without low-light AF: -2 to 19)",
-    "evfMagnification": "1.02x",
+    "evfMagnification": "0.68x",
     "lcdSpec": "3.2-inch 1.04M-dot Flip-down touch",
     "cardSlots": "1x SD (UHS-I)",
     "isoRange": "100-51200 (Ext: 204800)",
@@ -26021,7 +26021,7 @@
     "hasIBIS": false,
     "afPoints": "209 points",
     "evfResolution": "2.36M-dot OLED",
-    "evfMagnification": "1.02x",
+    "evfMagnification": "0.68x",
     "lcdSpec": "3.2-inch 1.04M-dot vari-angle touch",
     "cardSlots": "1x SD (UHS-II)",
     "batterySpec": "EN-EL25a",
@@ -28264,7 +28264,7 @@
     "hasIBIS": false,
     "afPoints": "99 phase-detect points",
     "evfResolution": "2.36M-dot OLED",
-    "evfMagnification": "1.09x",
+    "evfMagnification": "0.73x",
     "lcdSpec": "3.0-inch 0.92M-dot tilting",
     "cardSlots": "1x SD / Memory Stick PRO Duo",
     "batterySpec": "NP-FW50 (360 shots CIPA)",
@@ -36392,7 +36392,7 @@
     "videoColorDepth": "8-bit",
     "retailPrice": 36990,
     "retailPriceDate": "2026-10",
-    "evfMagnification": "1.23x",
+    "evfMagnification": "0.62x",
     "afRange": "EV -3.5 to 20"
   },
   {
@@ -36433,7 +36433,7 @@
     "releaseMonth": 1,
     "processor": "TruePic X",
     "videoColorDepth": "10-bit",
-    "evfMagnification": "1.65x",
+    "evfMagnification": "0.83x",
     "afRange": "EV -5.5 to 19",
     "retailPrice": 64990,
     "retailPriceDate": "2026-11"
@@ -36477,7 +36477,7 @@
     "image_url": "/images/products/om-system/om-system-om-1.webp",
     "processor": "TruePic X",
     "videoColorDepth": "10-bit (H.265)",
-    "evfMagnification": "1.65x",
+    "evfMagnification": "0.83x",
     "afRange": "EV -5.5 to 19"
   },
   {
@@ -36519,7 +36519,7 @@
     "releaseMonth": 2,
     "processor": "TruePic X",
     "launchPrice": 59990,
-    "evfMagnification": "1.37x",
+    "evfMagnification": "0.69x",
     "afRange": "EV -5.5 to 19"
   },
   {
@@ -36561,7 +36561,7 @@
     "launchPrice": 37990,
     "processor": "TruePic IX",
     "videoColorDepth": "8-bit",
-    "evfMagnification": "1.37x",
+    "evfMagnification": "0.69x",
     "afRange": "EV -3.5 to 20"
   },
   {
@@ -36604,7 +36604,7 @@
     "videoColorDepth": "8-bit",
     "retailPrice": 36990,
     "retailPriceDate": "2026-10",
-    "evfMagnification": "1.37x",
+    "evfMagnification": "0.69x",
     "afRange": "EV -3.5 to 20"
   },
   {
@@ -36646,7 +36646,7 @@
     "image_url": "/images/products/om-system/olympus-om-d-e-m1-mark-iii.webp",
     "processor": "TruePic IX",
     "videoColorDepth": "8-bit",
-    "evfMagnification": "1.48x",
+    "evfMagnification": "0.74x",
     "afRange": "EV -3.5 to 20"
   },
   {
@@ -36688,7 +36688,7 @@
     "processor": "Dual TruePic VIII",
     "videoColorDepth": "8-bit",
     "hasWeatherSeal": true,
-    "evfMagnification": "1.65x",
+    "evfMagnification": "0.83x",
     "afRange": "EV -3.5 to 20"
   },
   {
@@ -36728,7 +36728,7 @@
     "processor": "TruePic VIII",
     "hasWeatherSeal": true,
     "logSupport": "None",
-    "evfMagnification": "1.37x",
+    "evfMagnification": "0.69x",
     "videoColorDepth": "8-bit 4:2:2 (HDMI)"
   },
   {
@@ -36769,7 +36769,7 @@
     "processor": "TruePic VIII",
     "hasWeatherSeal": false,
     "logSupport": "None",
-    "evfMagnification": "1.23x"
+    "evfMagnification": "0.62x"
   },
   {
     "id": "olympus-pen-e-p7",
@@ -36886,7 +36886,7 @@
     "afTargets": "Human (Face/Eye)",
     "logSupport": "OM-Log400",
     "image_url": "/images/products/om-system/olympus-om-d-e-m1-mark-ii.webp",
-    "evfMagnification": "1.48x",
+    "evfMagnification": "0.74x",
     "afRange": "EV -3.5 to 20",
     "videoColorDepth": "8-bit 4:2:2 (HDMI)"
   },
@@ -36928,7 +36928,7 @@
     "logSupport": "None",
     "ibisRating": "5 stops",
     "image_url": "/images/products/om-system/olympus-pen-f.webp",
-    "evfMagnification": "1.23x"
+    "evfMagnification": "0.62x"
   },
   {
     "id": "olympus-pen-e-pl8",
@@ -37005,7 +37005,7 @@
     "logSupport": "None",
     "ibisRating": "4 stops",
     "image_url": "/images/products/om-system/olympus-om-d-e-m10-mark-iii.webp",
-    "evfMagnification": "1.23x"
+    "evfMagnification": "0.62x"
   },
   {
     "id": "olympus-pen-e-pl9",
@@ -37083,7 +37083,7 @@
     "afTargets": "Human (Face/Eye)",
     "image_url": "/images/products/om-system/olympus-om-d-e-m5-mark-ii.webp",
     "ibisRating": "5 stops",
-    "evfMagnification": "1.48x",
+    "evfMagnification": "0.74x",
     "logSupport": "None"
   },
   {
@@ -37123,7 +37123,7 @@
     "afTargets": "Human (Face/Eye)",
     "image_url": "/images/products/om-system/olympus-om-d-e-m10-mark-ii.webp",
     "ibisRating": "4 stops",
-    "evfMagnification": "1.23x",
+    "evfMagnification": "0.62x",
     "logSupport": "None"
   },
   {
@@ -37236,7 +37236,7 @@
     "afTargets": "Human (Face/Eye)",
     "image_url": "/images/products/om-system/olympus-om-d-e-m10.webp",
     "ibisRating": "3.5 stops",
-    "evfMagnification": "1.15x",
+    "evfMagnification": "0.57x",
     "logSupport": "None"
   },
   {
@@ -37276,7 +37276,7 @@
     "afTargets": "Human (Face/Eye)",
     "image_url": "/images/products/om-system/olympus-om-d-e-m1.webp",
     "ibisRating": "4 stops",
-    "evfMagnification": "1.48x",
+    "evfMagnification": "0.74x",
     "logSupport": "None"
   },
   {
@@ -37388,7 +37388,7 @@
     "dimensions": "121 x 89.6 x 41.9 mm",
     "afTargets": "Human (Face/Eye)",
     "ibisRating": "5 stops",
-    "evfMagnification": "1.15x",
+    "evfMagnification": "0.58x",
     "logSupport": "None"
   },
   {
@@ -46463,7 +46463,7 @@
     "isoRange": "100-12800",
     "burstSpeed": "8fps",
     "videoResolution": "Full HD 30p",
-    "evfMagnification": "1.04x",
+    "evfMagnification": "0.68x",
     "lcdSpec": "3.0-inch 0.61M-dot vari-angle",
     "cardSlots": "1x SD/SDHC/SDXC",
     "batterySpec": "BP1310 (360 shots CIPA)",
@@ -46693,7 +46693,7 @@
     "burstSpeed": "9fps",
     "videoResolution": "Full HD 60p",
     "evfResolution": "2.36M-dot",
-    "evfMagnification": "1.0x",
+    "evfMagnification": "0.64x",
     "lcdSpec": "3.0-inch 1.04M-dot vari-angle touch",
     "cardSlots": "1x SD/SDHC/SDXC",
     "batterySpec": "BP1410 (360 shots CIPA)",
@@ -46804,7 +46804,7 @@
     "videoResolution": "4K 30p / Full HD 120p",
     "afPoints": "205 phase-detect points",
     "evfResolution": "2.36M-dot OLED",
-    "evfMagnification": "1.04x",
+    "evfMagnification": "0.69x",
     "lcdSpec": "3.0-inch 1.04M-dot tilting touch",
     "cardSlots": "1x SD (UHS-II)",
     "batterySpec": "BP1900 (500 shots CIPA)",
@@ -66269,7 +66269,7 @@
     "image_url": "/images/products/om-system/olympus-stylus-1.webp",
     "launchPrice": 19900,
     "hasWeatherSeal": false,
-    "evfMagnification": "1.15x",
+    "evfMagnification": "0.58x",
     "processor": "TruePic VI",
     "sensorType": "BSI-CMOS",
     "ports": "USB 2.0, HDMI",
@@ -67026,7 +67026,7 @@
     "isoRange": "100-12800",
     "burstSpeed": "7fps",
     "hasWeatherSeal": false,
-    "evfMagnification": "1.15x",
+    "evfMagnification": "0.58x",
     "sensorType": "BSI-CMOS",
     "cardSlots": "1x SD/SDHC/SDXC",
     "ports": "USB 2.0, HDMI",
@@ -76700,7 +76700,7 @@
     "afPoints": "9 points",
     "hasIBIS": false,
     "evfResolution": "2.36M-dot LCD",
-    "evfMagnification": "1.10x",
+    "evfMagnification": "0.73x",
     "lcdSpec": "3.0-inch 1.62M-dot",
     "cardSlots": "1x SD (SDHC/SDXC)",
     "batterySpec": "BP-61",
@@ -76733,7 +76733,7 @@
     "afPoints": "9 points",
     "hasIBIS": false,
     "evfResolution": "2.36M-dot LCD",
-    "evfMagnification": "0.96x",
+    "evfMagnification": "0.74x",
     "lcdSpec": "3.0-inch 1.62M-dot",
     "cardSlots": "1x SD (SDHC/SDXC)",
     "batterySpec": "BP-61",
@@ -77027,7 +77027,7 @@
     "hasIBIS": false,
     "videoResolution": "Full HD 60p",
     "evfResolution": "2.36M-dot OLED",
-    "evfMagnification": "1.09x",
+    "evfMagnification": "0.73x",
     "lcdSpec": "3.0-inch 0.92M-dot tilting",
     "cardSlots": "1x SD / Memory Stick PRO Duo",
     "batterySpec": "NP-FW50 (430 shots CIPA)",
