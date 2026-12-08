@@ -44011,7 +44011,8 @@
     "afTargets": "Human",
     "retailPrice": 74600,
     "retailPriceDate": "2026-10",
-    "videoColorDepth": "12-bit (Blackmagic RAW)"
+    "videoColorDepth": "12-bit (Blackmagic RAW)",
+    "image_url": "/images/products/blackmagic-design/blackmagic-pyxis-6k.webp"
   },
   {
     "id": "blackmagic-pyxis-12k",
@@ -54429,7 +54430,8 @@
       }
     ],
     "sensorFormat": "Medium Format",
-    "hasCustomButton": false
+    "hasCustomButton": false,
+    "image_url": "/images/products/laowa/laowa-24mm-f2-zero-d-tilt-shift.webp"
   },
   {
     "id": "laowa-aurogon-ff-10-50x-na0-5-supermicro-apo",
@@ -74163,7 +74165,8 @@
     "hasCustomButton": false,
     "specialElements": "4 Anomalous Partial Dispersion",
     "sensorFormat": "Full Frame",
-    "hasApertureRing": true
+    "hasApertureRing": true,
+    "image_url": "/images/products/voigtlander/voigtlander-apo-lanthar-50mm-f3-5.webp"
   },
   {
     "id": "voigtlander-apo-ultron-90mm-f2",
@@ -76629,7 +76632,8 @@
     "lcdSpec": "3.0-inch 1.62M-dot vari-angle touch",
     "dimensions": "139.3 x 88.9 x 45.8 mm",
     "weightGrams": 496,
-    "hasWeatherSeal": true
+    "hasWeatherSeal": true,
+    "image_url": "/images/products/om-system/om-system-om-3-astro.webp"
   },
   {
     "brand": "Panasonic",
@@ -77248,7 +77252,8 @@
     "dimensions": "129.7 x 77.8 x 84.5 mm",
     "weightGrams": 715,
     "retailPrice": 127980,
-    "retailPriceDate": "2026-11"
+    "retailPriceDate": "2026-11",
+    "image_url": "/images/products/sony/sony-fx3a.webp"
   },
   {
     "brand": "Viltrox",
@@ -77321,7 +77326,8 @@
     "motorType": "RDD (Rotary Direct Drive)",
     "hasWeatherSeal": true,
     "hasApertureRing": true,
-    "coatings": "Water and Oil-Repellent Coating"
+    "coatings": "Water and Oil-Repellent Coating",
+    "image_url": "/images/products/sigma/sigma-50mm-f1-4-cl-dg-contemporary.webp"
   },
   {
     "brand": "7Artisans",
@@ -95387,7 +95393,8 @@
           "name": "Nikon Z"
         }
       }
-    ]
+    ],
+    "image_url": "/images/products/nikon/nikon-z70.webp"
   },
   {
     "id": "fujifilm-x-t6",
@@ -95435,7 +95442,8 @@
     "cardSlots": "2x SD (UHS-II)",
     "batterySpec": "NP-W255",
     "ports": "USB-C (10Gbps), Micro HDMI, 3.5mm mic, 2.5mm remote, flash sync",
-    "hasWeatherSeal": true
+    "hasWeatherSeal": true,
+    "image_url": "/images/products/fujifilm/fujifilm-x-t6.webp"
   },
   {
     "id": "fujifilm-xf-50-140mm-f2-8-r-lm-ois-wr-ii",
@@ -95469,7 +95477,8 @@
     "filterSizeMm": 72,
     "hasOIS": true,
     "hasWeatherSeal": true,
-    "hasApertureRing": true
+    "hasApertureRing": true,
+    "image_url": "/images/products/fujifilm/fujifilm-xf-50-140mm-f2-8-r-lm-ois-wr-ii.webp"
   },
   {
     "id": "panasonic-lumix-shx1",
@@ -95502,7 +95511,8 @@
           "name": "L-Mount"
         }
       }
-    ]
+    ],
+    "image_url": "/images/products/panasonic/panasonic-lumix-shx1.webp"
   },
   {
     "id": "sigma-fp2",
@@ -95537,7 +95547,8 @@
           "name": "L-Mount"
         }
       }
-    ]
+    ],
+    "image_url": "/images/products/sigma/sigma-fp2.webp"
   },
   {
     "id": "leica-q3-43-monochrom",
@@ -95567,7 +95578,8 @@
     "hasWeatherSeal": true,
     "afPoints": "315 points",
     "afTargets": "Human, Animal",
-    "fixedLens": "43mm F2 (APO-Summicron ASPH.)"
+    "fixedLens": "43mm F2 (APO-Summicron ASPH.)",
+    "image_url": "/images/products/leica/leica-q3-43-monochrom.webp"
   },
   {
     "id": "leica-summicron-m-66-f2",
@@ -95596,7 +95608,8 @@
     "opticalDesign": "6 elements in 5 groups",
     "motorType": "Manual focus",
     "filterSizeMm": 49,
-    "hasApertureRing": true
+    "hasApertureRing": true,
+    "image_url": "/images/products/leica/leica-summicron-m-66-f2.webp"
   },
   {
     "id": "sigma-aizu-prime-21mm-t1-3-lf",
@@ -95766,7 +95779,8 @@
     "focalLengthMinMm": 18,
     "focalLengthMaxMm": 18,
     "apertureMax": 2.8,
-    "motorType": "VCM"
+    "motorType": "VCM",
+    "image_url": "/images/products/yongnuo/yongnuo-yn18mm-f2-8s-df-vcm.webp"
   },
   {
     "id": "sirui-aurora-15mm-f1-6",
@@ -95883,7 +95897,8 @@
     ],
     "sensorFormat": "Full Frame",
     "motorType": "STM",
-    "hasApertureRing": true
+    "hasApertureRing": true,
+    "image_url": "/images/products/sirui/sirui-swift-20mm-f2-4.webp"
   },
   {
     "id": "sirui-swift-40mm-f2-2",
@@ -95924,7 +95939,8 @@
     "closeFocus": "0.4m",
     "opticalDesign": "11 elements in 8 groups",
     "motorType": "STM",
-    "filterSizeMm": 58
+    "filterSizeMm": 58,
+    "image_url": "/images/products/sirui/sirui-swift-40mm-f2-2.webp"
   },
   {
     "id": "ttartisans-af-12mm-f2-8",
@@ -95997,7 +96013,8 @@
           "name": "Hasselblad X"
         }
       }
-    ]
+    ],
+    "image_url": "/images/products/astrhori/astrhori-8mm-f2-4-circular-fisheye.webp"
   },
   {
     "id": "thypoch-simera-c-100mm-t1-9",
@@ -96033,7 +96050,8 @@
       }
     ],
     "hasWeatherSeal": true,
-    "coatings": "Multi-layer anti-reflective coating"
+    "coatings": "Multi-layer anti-reflective coating",
+    "image_url": "/images/products/thypoch/thypoch-simera-c-100mm-t1-9.webp"
   },
   {
     "id": "thypoch-sculptor-af-23mm-f-1-4",
@@ -96065,7 +96083,8 @@
     "coatings": "E.PM coating",
     "motorType": "STM",
     "filterSizeMm": 52,
-    "hasApertureRing": true
+    "hasApertureRing": true,
+    "image_url": "/images/products/thypoch/thypoch-sculptor-af-23mm-f-1-4.webp"
   },
   {
     "id": "mitakon-speedmaster-65mm-f1-4-ii",
@@ -96101,7 +96120,8 @@
         }
       }
     ],
-    "sensorFormat": "Medium Format"
+    "sensorFormat": "Medium Format",
+    "image_url": "/images/products/mitakon/mitakon-speedmaster-65mm-f1-4-ii.webp"
   },
   {
     "id": "mitakon-speedmaster-45mm-f1-4",
@@ -96333,6 +96353,7 @@
     "ports": "USB-C",
     "dimensions": "89.6 x 58.7 x 46.1 mm",
     "weightGrams": 197,
-    "hasWeatherSeal": true
+    "hasWeatherSeal": true,
+    "image_url": "/images/products/gopro/gopro-mission-1-pro-ils.webp"
   }
 ]
