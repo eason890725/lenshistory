@@ -95350,5 +95350,989 @@
     "dimensions": "Ø69.8 x 48.9 mm",
     "releaseYear": 2014,
     "releaseMonth": 9
+  },
+  {
+    "id": "nikon-z70",
+    "slug": "nikon-z70",
+    "brand": "Nikon",
+    "modelName": "Nikon Z70",
+    "gearType": "CAMERA_BODY",
+    "officialUrl": "https://nij.nikon.com/products/lineup/mirrorless/z70/",
+    "releaseYear": 2026,
+    "releaseMonth": 12,
+    "megapixels": "41.0MP",
+    "sensorType": "BSI CMOS",
+    "processor": "EXPEED 7",
+    "isoRange": "100-25600 (Ext: 50-51200)",
+    "burstSpeed": "11fps (Mech) / 20fps (Elec)",
+    "videoResolution": "8K 60p / 4K 120p / Full HD 120p",
+    "videoColorDepth": "12-bit RAW / 10-bit 4:2:2",
+    "logSupport": "N-Log, HLG",
+    "hasIBIS": true,
+    "ibisRating": "7.5 stops",
+    "afPoints": "493 points",
+    "afRange": "EV -7 to 19",
+    "evfResolution": "3.69M-dot OLED",
+    "evfMagnification": "0.80x",
+    "lcdSpec": "3.2-inch 1.04M-dot vari-angle touch",
+    "cardSlots": "Dual slot: CFexpress Type B/XQD, SD (UHS-II)",
+    "batterySpec": "EN-EL15c",
+    "ports": "USB-C, HDMI Type D, mic, headphone",
+    "dimensions": "131.9 x 98.9 x 88.8 mm",
+    "weightGrams": 682,
+    "sensorFormat": "APS-C",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Nikon Z"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fujifilm-x-t6",
+    "slug": "fujifilm-x-t6",
+    "brand": "Fujifilm",
+    "modelName": "Fujifilm X-T6",
+    "gearType": "CAMERA_BODY",
+    "officialUrl": "https://www.fujifilm-x.com/global/products/cameras/x-t6/",
+    "releaseYear": 2026,
+    "releaseMonth": 12,
+    "weightGrams": 578,
+    "dimensions": "129.5 x 91 x 62.9 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Fujifilm X"
+        }
+      }
+    ],
+    "sensorFormat": "APS-C",
+    "megapixels": "40.2MP",
+    "sensorType": "X-Trans CMOS 6 HR (BSI)",
+    "processor": "X-Processor 6",
+    "isoRange": "125-12800 (Ext: 64-51200)",
+    "burstSpeed": "15fps (Mech) / 20fps (Elec)",
+    "videoResolution": "8K 30p / 4K 60p / Full HD 240p",
+    "videoColorDepth": "10-bit 4:2:2",
+    "logSupport": "F-Log, F-Log2",
+    "hasIBIS": true,
+    "ibisRating": "8.0 stops",
+    "afPoints": "425 points",
+    "afTargets": [
+      "Human",
+      "Animal",
+      "Bird",
+      "Car",
+      "Motorcycle",
+      "Bicycle",
+      "Train",
+      "Airplane"
+    ],
+    "evfResolution": "3.69M-dot OLED",
+    "evfMagnification": "0.80x",
+    "lcdSpec": "3.0-inch 1.84M-dot",
+    "cardSlots": "2x SD (UHS-II)",
+    "batterySpec": "NP-W255",
+    "ports": "USB-C (10Gbps), Micro HDMI, 3.5mm mic, 2.5mm remote, flash sync",
+    "hasWeatherSeal": true
+  },
+  {
+    "id": "fujifilm-xf-50-140mm-f2-8-r-lm-ois-wr-ii",
+    "slug": "fujifilm-xf-50-140mm-f2-8-r-lm-ois-wr-ii",
+    "brand": "Fujifilm",
+    "modelName": "Fujifilm XF 50-140mm F2.8 R LM OIS WR II",
+    "gearType": "LENS",
+    "lensType": "ZOOM",
+    "officialUrl": "https://www.fujifilm-x.com/global/products/lenses/xf50-140mmf28-r-lm-ois-wr-ii/specifications/",
+    "releaseYear": 2026,
+    "releaseMonth": 12,
+    "weightGrams": 615,
+    "dimensions": "Ø78.3 x 135.5 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Fujifilm X"
+        }
+      }
+    ],
+    "sensorFormat": "APS-C",
+    "focalLengthMinMm": 50,
+    "focalLengthMaxMm": 140,
+    "apertureMax": 2.8,
+    "minAperture": "22",
+    "closeFocus": "0.5m",
+    "maxMagnification": "0.29x",
+    "opticalDesign": "18 elements in 13 groups",
+    "specialElements": "2 Super ED, 2 ED, 4 Aspherical",
+    "motorType": "Linear Motor",
+    "filterSizeMm": 72,
+    "hasOIS": true,
+    "hasWeatherSeal": true,
+    "hasApertureRing": true
+  },
+  {
+    "id": "panasonic-lumix-shx1",
+    "slug": "panasonic-lumix-shx1",
+    "brand": "Panasonic",
+    "modelName": "Panasonic LUMIX SHX1",
+    "gearType": "CAMERA_BODY",
+    "officialUrl": "https://panasonic.jp/dc/products/AU-SHX1.html",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "sensorFormat": "Full Frame",
+    "megapixels": "24.1MP",
+    "sensorType": "Partially stacked CMOS",
+    "isoRange": "100-51200 (Ext: 50-204800)",
+    "videoResolution": "6K 30p / 5.1K 60p / 4K 120p",
+    "videoColorDepth": "10-bit 4:2:2",
+    "logSupport": "V-Log, ARRI LogC3",
+    "hasIBIS": true,
+    "afPoints": "779 points",
+    "lcdSpec": "3.0-inch 1.84M-dot",
+    "cardSlots": "1x CFexpress Type B, 1x SDXC",
+    "batterySpec": "Micro V-Mount battery",
+    "ports": "USB-C x2, HDMI Type A, 12G-SDI, timecode in/out, mic, headphone, remote",
+    "dimensions": "110.7 x 112.6 x 120.2 mm",
+    "weightGrams": 984,
+    "hasWeatherSeal": false,
+    "mounts": [
+      {
+        "mount": {
+          "name": "L-Mount"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sigma-fp2",
+    "slug": "sigma-fp2",
+    "brand": "Sigma",
+    "modelName": "Sigma FP2",
+    "gearType": "CAMERA_BODY",
+    "officialUrl": "https://www.sigma-global.com/en/cameras/fp2/",
+    "releaseYear": 2026,
+    "releaseMonth": 10,
+    "megapixels": "24.5MP",
+    "sensorType": "Partially stacked CMOS",
+    "sensorFormat": "Full Frame",
+    "isoRange": "100-102400 (Ext: 6-102400)",
+    "burstSpeed": "20fps (Elec)",
+    "videoResolution": "6K 60p / 4K 60p (120p crop) / 2K 120p",
+    "videoColorDepth": "12-bit (ProRes RAW)",
+    "logSupport": "L-Log",
+    "hasIBIS": false,
+    "afTargets": "Human, Animal, Bird",
+    "afRange": "EV -5 to 18",
+    "lcdSpec": "3.15-inch 2.1M-dot tilting touch",
+    "cardSlots": "1x SD (UHS-II)",
+    "batterySpec": "BP-91 (370 shots)",
+    "ports": "USB-C x2 (USB 2.0 / USB 3.2), HDMI Type A, mic/timecode, flash sync (via HU-21)",
+    "dimensions": "112.8 x 69.9 x 41.8 mm",
+    "weightGrams": 460,
+    "hasWeatherSeal": true,
+    "mounts": [
+      {
+        "mount": {
+          "name": "L-Mount"
+        }
+      }
+    ]
+  },
+  {
+    "id": "leica-q3-43-monochrom",
+    "slug": "leica-q3-43-monochrom",
+    "brand": "Leica",
+    "modelName": "Leica Q3 43 Monochrom",
+    "gearType": "CAMERA_BODY",
+    "officialUrl": "https://leica-camera.com/en-int/photography/cameras/q/q3-43-monochrom",
+    "releaseYear": 2026,
+    "releaseMonth": 12,
+    "sensorFormat": "Full Frame",
+    "megapixels": "60.3MP",
+    "sensorType": "BSI-CMOS",
+    "processor": "Maestro IV",
+    "isoRange": "100-200000",
+    "burstSpeed": "15fps (Elec)",
+    "hasIBIS": false,
+    "logSupport": "L-Log, HLG",
+    "evfResolution": "5.76M-dot OLED",
+    "evfMagnification": "0.76x",
+    "lcdSpec": "3.0-inch 1.84M-dot tilting touch",
+    "cardSlots": "1x SD",
+    "batterySpec": "BP-SCL6 (361 shots CIPA)",
+    "ports": "USB 3.1 Gen 2 Type-C, HDMI Type D",
+    "weightGrams": 794,
+    "dimensions": "130 x 80.3 x 97.6 mm",
+    "hasWeatherSeal": true,
+    "afPoints": "315 points",
+    "afTargets": "Human, Animal",
+    "fixedLens": "43mm F2 (APO-Summicron ASPH.)"
+  },
+  {
+    "id": "leica-summicron-m-66-f2",
+    "slug": "leica-summicron-m-66-f2",
+    "brand": "Leica",
+    "modelName": "Leica Summicron-M 66 f/2",
+    "gearType": "LENS",
+    "releaseYear": 2026,
+    "releaseMonth": 9,
+    "weightGrams": 456,
+    "dimensions": "Ø60 x 60.1 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Leica M"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 66,
+    "focalLengthMaxMm": 66,
+    "apertureMax": 2,
+    "minAperture": "16",
+    "closeFocus": "1m",
+    "maxMagnification": "0.07x",
+    "opticalDesign": "6 elements in 5 groups",
+    "motorType": "Manual focus",
+    "filterSizeMm": 49,
+    "hasApertureRing": true
+  },
+  {
+    "id": "sigma-aizu-prime-21mm-t1-3-lf",
+    "slug": "sigma-aizu-prime-21mm-t1-3-lf",
+    "brand": "Sigma",
+    "modelName": "Sigma Aizu Prime 21mm T1.3 LF",
+    "gearType": "LENS",
+    "officialUrl": "https://www.sigma-global.com/en/cine-lenses/aizu-prime/21_13/",
+    "releaseYear": 2026,
+    "releaseMonth": 9,
+    "focalLengthMinMm": 21,
+    "focalLengthMaxMm": 21,
+    "apertureMax": "T1.3",
+    "minAperture": "T22",
+    "closeFocus": "0.35m",
+    "maxMagnification": "0.10x",
+    "filterSizeMm": 0,
+    "dimensions": "Ø95 x 154.1 mm",
+    "weightGrams": 1700,
+    "motorType": "Manual focus",
+    "hasApertureRing": true,
+    "sensorFormat": "Full Frame",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      }
+    ]
+  },
+  {
+    "id": "sigma-aizu-prime-100mm-t1-3-lf",
+    "slug": "sigma-aizu-prime-100mm-t1-3-lf",
+    "brand": "Sigma",
+    "modelName": "Sigma Aizu Prime 100mm T1.3 LF",
+    "gearType": "LENS",
+    "officialUrl": "https://www.sigma-global.com/en/cine-lenses/aizu-prime/100_13/",
+    "releaseYear": 2026,
+    "releaseMonth": 9,
+    "weightGrams": 2300,
+    "dimensions": "Ø95 x 178 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 100,
+    "focalLengthMaxMm": 100,
+    "apertureMax": 1.3,
+    "minAperture": "T22",
+    "closeFocus": "1m",
+    "maxMagnification": "0.11x",
+    "motorType": "Manual focus",
+    "filterSizeMm": 0
+  },
+  {
+    "id": "sigma-aizu-prime-125mm-t1-3-lf",
+    "slug": "sigma-aizu-prime-125mm-t1-3-lf",
+    "brand": "Sigma",
+    "modelName": "Sigma Aizu Prime 125mm T1.3 LF",
+    "gearType": "LENS",
+    "officialUrl": "https://www.sigma-global.com/en/cine-lenses/aizu-prime/125_13/",
+    "releaseYear": 2026,
+    "releaseMonth": 9,
+    "focalLengthMinMm": 125,
+    "focalLengthMaxMm": 125,
+    "apertureMax": "T1.3",
+    "minAperture": "T22",
+    "closeFocus": "1.25m",
+    "maxMagnification": "0.11x",
+    "filterSizeMm": 0,
+    "dimensions": "Ø114 x 186.8 mm",
+    "weightGrams": 2300,
+    "motorType": "Manual focus",
+    "hasApertureRing": true,
+    "sensorFormat": "Full Frame",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      }
+    ]
+  },
+  {
+    "id": "voigtlander-nokton-35mm-f1-2-aspherical-sony-e-nikon-z",
+    "slug": "voigtlander-nokton-35mm-f1-2-aspherical-sony-e-nikon-z",
+    "brand": "Voigtlander",
+    "modelName": "Voigtländer NOKTON 35mm F1.2 Aspherical (Sony E / Nikon Z)",
+    "gearType": "LENS",
+    "officialUrl": "https://www.cosina.co.jp/voigtlander/e-mount/nokton-35mm-f1-2-aspherical/",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "weightGrams": 380,
+    "dimensions": "Ø68.1 x 60.2 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      },
+      {
+        "mount": {
+          "name": "Nikon Z"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 35,
+    "focalLengthMaxMm": 35,
+    "apertureMax": 1.2,
+    "minAperture": "22",
+    "closeFocus": "0.3m",
+    "maxMagnification": "0.17x",
+    "opticalDesign": "9 elements in 7 groups",
+    "motorType": "Manual focus",
+    "filterSizeMm": 58,
+    "hasApertureRing": true
+  },
+  {
+    "id": "voigtlander-color-skopar-35mm-f2-5-skopar-100th-model",
+    "slug": "voigtlander-color-skopar-35mm-f2-5-skopar-100th-model",
+    "brand": "Voigtlander",
+    "modelName": "Voigtländer COLOR-SKOPAR 35mm F2.5 -SKOPAR 100th model- VM",
+    "gearType": "LENS",
+    "officialUrl": "https://www.cosina.co.jp/voigtlander/vm-mount/color-skopar-35mm-f2-5-skopar-100th-model/",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "weightGrams": 134,
+    "dimensions": "Ø55 x 23 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Leica M"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 35,
+    "focalLengthMaxMm": 35,
+    "apertureMax": 2.5,
+    "minAperture": "22",
+    "closeFocus": "0.7m",
+    "opticalDesign": "7 elements in 5 groups",
+    "motorType": "Manual focus",
+    "filterSizeMm": 39
+  },
+  {
+    "id": "yongnuo-yn18mm-f2-8s-df-vcm",
+    "slug": "yongnuo-yn18mm-f2-8s-df-vcm",
+    "brand": "Yongnuo",
+    "modelName": "Yongnuo YN18mm F2.8S DF VCM",
+    "gearType": "LENS",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 18,
+    "focalLengthMaxMm": 18,
+    "apertureMax": 2.8,
+    "motorType": "VCM"
+  },
+  {
+    "id": "sirui-aurora-15mm-f1-6",
+    "slug": "sirui-aurora-15mm-f1-6",
+    "brand": "Sirui",
+    "modelName": "Sirui Aurora 15mm F1.6 Full-Frame Autofocus",
+    "gearType": "LENS",
+    "officialUrl": "https://store.sirui.com/products/aurora-series-15mm-f1-6-full-frame-autofocus-lens",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "focalLengthMinMm": 15,
+    "focalLengthMaxMm": 15,
+    "apertureMax": 1.6,
+    "minAperture": "16",
+    "opticalDesign": "17 elements in 12 groups",
+    "closeFocus": "0.3m",
+    "maxMagnification": "0.08x",
+    "filterSizeMm": 77,
+    "dimensions": "Ø82 x 106.4 mm",
+    "weightGrams": 540,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      },
+      {
+        "mount": {
+          "name": "L-Mount"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "motorType": "STM",
+    "hasWeatherSeal": true,
+    "hasApertureRing": true,
+    "hasCustomButton": true
+  },
+  {
+    "id": "sirui-aurora-24mm-f1-4",
+    "slug": "sirui-aurora-24mm-f1-4",
+    "brand": "Sirui",
+    "modelName": "Sirui Aurora 24mm F1.4 Full-Frame Autofocus",
+    "gearType": "LENS",
+    "officialUrl": "https://store.sirui.com/products/aurora-series-24mm-f1-4-full-frame-autofocus-lens",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "focalLengthMinMm": 24,
+    "focalLengthMaxMm": 24,
+    "apertureMax": 1.4,
+    "minAperture": "16",
+    "opticalDesign": "14 elements in 11 groups",
+    "specialElements": "4 ED, 3 HRI, 3 Aspherical",
+    "closeFocus": "0.26m",
+    "maxMagnification": "0.15x",
+    "filterSizeMm": 62,
+    "dimensions": "Ø76 x 106.6 mm",
+    "weightGrams": 550,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      },
+      {
+        "mount": {
+          "name": "L-Mount"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "motorType": "STM",
+    "hasApertureRing": true,
+    "hasWeatherSeal": true,
+    "hasCustomButton": true
+  },
+  {
+    "id": "sirui-swift-20mm-f2-4",
+    "slug": "sirui-swift-20mm-f2-4",
+    "brand": "Sirui",
+    "modelName": "Sirui Swift 20mm F2.4 Full-Frame Autofocus",
+    "gearType": "LENS",
+    "officialUrl": "https://store.sirui.com/products/sirui-swift-series-20mm-f2-4-40mm-f2-2-full-frame-autofocus-lens",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "focalLengthMinMm": 20,
+    "focalLengthMaxMm": 20,
+    "apertureMax": 2.4,
+    "opticalDesign": "11 elements in 9 groups",
+    "closeFocus": "0.2m",
+    "filterSizeMm": 58,
+    "weightGrams": 210,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      },
+      {
+        "mount": {
+          "name": "Nikon Z"
+        }
+      },
+      {
+        "mount": {
+          "name": "L-Mount"
+        }
+      },
+      {
+        "mount": {
+          "name": "Fujifilm X"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "motorType": "STM",
+    "hasApertureRing": true
+  },
+  {
+    "id": "sirui-swift-40mm-f2-2",
+    "slug": "sirui-swift-40mm-f2-2",
+    "brand": "Sirui",
+    "modelName": "Sirui Swift 40mm F2.2",
+    "gearType": "LENS",
+    "officialUrl": "https://store.sirui.com/products/sirui-swift-series-20mm-f2-4-40mm-f2-2-full-frame-autofocus-lens",
+    "releaseYear": 2026,
+    "releaseMonth": 10,
+    "weightGrams": 210,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      },
+      {
+        "mount": {
+          "name": "L-Mount"
+        }
+      },
+      {
+        "mount": {
+          "name": "Nikon Z"
+        }
+      },
+      {
+        "mount": {
+          "name": "Fujifilm X"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 40,
+    "focalLengthMaxMm": 40,
+    "apertureMax": 2.2,
+    "closeFocus": "0.4m",
+    "opticalDesign": "11 elements in 8 groups",
+    "motorType": "STM",
+    "filterSizeMm": 58
+  },
+  {
+    "id": "ttartisans-af-12mm-f2-8",
+    "slug": "ttartisans-af-12mm-f2-8",
+    "brand": "TTArtisans",
+    "modelName": "TTArtisans AF 12mm F2.8",
+    "gearType": "LENS",
+    "officialUrl": "https://www.ttartisan.com/?af-lens/368.html",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      },
+      {
+        "mount": {
+          "name": "Nikon Z"
+        }
+      },
+      {
+        "mount": {
+          "name": "L-Mount"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 12,
+    "focalLengthMaxMm": 12,
+    "apertureMax": 2.8,
+    "minAperture": "16",
+    "closeFocus": "0.18m",
+    "opticalDesign": "16 elements in 10 groups",
+    "specialElements": "2 Aspherical",
+    "motorType": "STM stepping motor",
+    "filterSizeMm": 82,
+    "hasApertureRing": true
+  },
+  {
+    "id": "astrhori-8mm-f2-4-circular-fisheye",
+    "slug": "astrhori-8mm-f2-4-circular-fisheye",
+    "brand": "AstrHori",
+    "modelName": "AstrHori 8mm F2.4 Circular Fisheye",
+    "gearType": "LENS",
+    "releaseYear": 2026,
+    "releaseMonth": 10,
+    "lensType": "PRIME",
+    "focalLengthMinMm": 8,
+    "focalLengthMaxMm": 8,
+    "apertureMax": 2.4,
+    "minAperture": "16",
+    "closeFocus": "0.1m",
+    "opticalDesign": "10 elements in 8 groups",
+    "specialElements": "2 ED, 2 HR",
+    "motorType": "Manual focus",
+    "filterSizeMm": 0,
+    "weightGrams": 511,
+    "dimensions": "Ø80 x 62 mm",
+    "hasApertureRing": true,
+    "sensorFormat": "Medium Format",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Fujifilm G"
+        }
+      },
+      {
+        "mount": {
+          "name": "Hasselblad X"
+        }
+      }
+    ]
+  },
+  {
+    "id": "thypoch-simera-c-100mm-t1-9",
+    "slug": "thypoch-simera-c-100mm-t1-9",
+    "brand": "Thypoch",
+    "modelName": "Thypoch Simera-C 100mm T1.9",
+    "gearType": "LENS",
+    "officialUrl": "https://www.thypoch.com/en/simera-c/16-21-28-35-50-75mm",
+    "series": "Simera-C",
+    "releaseYear": 2026,
+    "releaseMonth": 10,
+    "focalLengthMinMm": 100,
+    "focalLengthMaxMm": 100,
+    "apertureMax": "T1.9",
+    "opticalDesign": "11 elements in 8 groups",
+    "closeFocus": "0.85m",
+    "filterSizeMm": 67,
+    "weightGrams": 451,
+    "dimensions": "Ø72 x 76.6 mm",
+    "hasApertureRing": true,
+    "motorType": "Manual focus",
+    "sensorFormat": "Full Frame",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Leica M"
+        }
+      },
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      }
+    ],
+    "hasWeatherSeal": true,
+    "coatings": "Multi-layer anti-reflective coating"
+  },
+  {
+    "id": "thypoch-sculptor-af-23mm-f-1-4",
+    "slug": "thypoch-sculptor-af-23mm-f-1-4",
+    "brand": "Thypoch",
+    "modelName": "Thypoch Sculptor AF 23mm f/1.4",
+    "gearType": "LENS",
+    "officialUrl": "https://www.thypoch.com/sculptor/23mm",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "weightGrams": 283,
+    "dimensions": "Ø55 x 71.4 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Fujifilm X"
+        }
+      }
+    ],
+    "sensorFormat": "APS-C",
+    "focalLengthMinMm": 23,
+    "focalLengthMaxMm": 23,
+    "apertureMax": 1.4,
+    "minAperture": "16",
+    "closeFocus": "0.25m",
+    "maxMagnification": "0.132x",
+    "opticalDesign": "12 elements in 10 groups",
+    "specialElements": "4 ED, 2 Aspherical, 1 HRI",
+    "coatings": "E.PM coating",
+    "motorType": "STM",
+    "filterSizeMm": 52,
+    "hasApertureRing": true
+  },
+  {
+    "id": "mitakon-speedmaster-65mm-f1-4-ii",
+    "slug": "mitakon-speedmaster-65mm-f1-4-ii",
+    "brand": "Mitakon",
+    "modelName": "Mitakon Speedmaster 65mm f/1.4 II",
+    "gearType": "LENS",
+    "officialUrl": "https://zyoptics.net/product/mitakon-speedmaster-65mm-f-1-4-gfx-ii/",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "focalLengthMinMm": 65,
+    "focalLengthMaxMm": 65,
+    "apertureMax": 1.4,
+    "minAperture": "16",
+    "closeFocus": "0.7m",
+    "maxMagnification": "0.25x",
+    "opticalDesign": "11 elements in 7 groups",
+    "specialElements": "2 HRI, 2 UD",
+    "motorType": "Manual focus",
+    "filterSizeMm": 67,
+    "hasApertureRing": true,
+    "weightGrams": 900,
+    "dimensions": "Ø80.5 x 95 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Fujifilm G"
+        }
+      },
+      {
+        "mount": {
+          "name": "Hasselblad X"
+        }
+      }
+    ],
+    "sensorFormat": "Medium Format"
+  },
+  {
+    "id": "mitakon-speedmaster-45mm-f1-4",
+    "slug": "mitakon-speedmaster-45mm-f1-4",
+    "brand": "Mitakon",
+    "modelName": "Mitakon Speedmaster 45mm f/1.4",
+    "gearType": "LENS",
+    "officialUrl": "https://zyoptics.net/product/zhongyi-speedmaster-45mm-f-1-4/",
+    "releaseYear": 2026,
+    "releaseMonth": 11,
+    "focalLengthMinMm": 45,
+    "focalLengthMaxMm": 45,
+    "apertureMax": 1.4,
+    "minAperture": "16",
+    "opticalDesign": "13 elements in 11 groups",
+    "specialElements": "2 High Refractive Index, 1 ED, 1 Aspherical",
+    "closeFocus": "0.45m",
+    "filterSizeMm": 62,
+    "dimensions": "Ø81 x 77.4 mm",
+    "weightGrams": 750,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Fujifilm G"
+        }
+      },
+      {
+        "mount": {
+          "name": "Hasselblad X"
+        }
+      }
+    ],
+    "sensorFormat": "Medium Format",
+    "motorType": "Manual focus",
+    "hasApertureRing": true
+  },
+  {
+    "id": "brightin-star-apo-35mm-f1-7-asph",
+    "slug": "brightin-star-apo-35mm-f1-7-asph",
+    "brand": "Brightin Star",
+    "modelName": "Brightin Star APO 35mm F1.7 ASPH",
+    "gearType": "LENS",
+    "officialUrl": "https://brightinstar.com/products/35mm-f1-7-apo-asph-leica-m-lens",
+    "releaseYear": 2026,
+    "releaseMonth": 8,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Leica M"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 35,
+    "focalLengthMaxMm": 35,
+    "apertureMax": 1.7,
+    "closeFocus": "0.3m",
+    "opticalDesign": "11 elements in 7 groups",
+    "specialElements": "3 Aspherical",
+    "motorType": "Manual focus"
+  },
+  {
+    "id": "light-lens-lab-35mm-f-2-apo",
+    "slug": "light-lens-lab-35mm-f-2-apo",
+    "brand": "Light Lens Lab",
+    "modelName": "Light Lens Lab 35mm f/2 APO",
+    "gearType": "LENS",
+    "officialUrl": "https://lightlenslab.com/products/light-lens-lab-35mm-f-2-apochromatic",
+    "releaseYear": 2026,
+    "releaseMonth": 8,
+    "dimensions": "Ø53 x 40.9 mm",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Leica M"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 35,
+    "focalLengthMaxMm": 35,
+    "apertureMax": 2,
+    "minAperture": "16",
+    "closeFocus": "0.3m",
+    "opticalDesign": "11 elements in 6 groups",
+    "specialElements": "4 Aspherical",
+    "coatings": "High-transmission multi-layer coating",
+    "motorType": "Manual focus",
+    "filterSizeMm": 39
+  },
+  {
+    "id": "pergear-50mm-f1-4",
+    "slug": "pergear-50mm-f1-4",
+    "brand": "Pergear",
+    "modelName": "Pergear 50mm f/1.4",
+    "gearType": "LENS",
+    "officialUrl": "https://www.pergear.com/products/pergear-50mm-f-1-4",
+    "releaseYear": 2026,
+    "releaseMonth": 8,
+    "weightGrams": 255,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      },
+      {
+        "mount": {
+          "name": "Nikon Z"
+        }
+      },
+      {
+        "mount": {
+          "name": "L-Mount"
+        }
+      },
+      {
+        "mount": {
+          "name": "Canon RF"
+        }
+      }
+    ],
+    "sensorFormat": "Full Frame",
+    "focalLengthMinMm": 50,
+    "focalLengthMaxMm": 50,
+    "apertureMax": 1.4,
+    "closeFocus": "0.6m",
+    "opticalDesign": "6 elements in 6 groups",
+    "coatings": "Multi-layer anti-reflective coating",
+    "motorType": "Manual focus",
+    "filterSizeMm": 52
+  },
+  {
+    "id": "pergear-10mm-f5-6-ii-fisheye",
+    "slug": "pergear-10mm-f5-6-ii-fisheye",
+    "brand": "Pergear",
+    "modelName": "Pergear 10mm F5.6 II Fisheye",
+    "gearType": "LENS",
+    "officialUrl": "https://www.pergear.com/products/pergear-10mm-f5-6/",
+    "releaseYear": 2026,
+    "releaseMonth": 10,
+    "focalLengthMinMm": 10,
+    "focalLengthMaxMm": 10,
+    "apertureMax": 5.6,
+    "opticalDesign": "6 elements in 5 groups",
+    "coatings": "Multi-layer coating",
+    "closeFocus": "0.15m",
+    "weightGrams": 120,
+    "dimensions": "Ø50 x 32 mm",
+    "motorType": "Manual focus",
+    "sensorFormat": "APS-C",
+    "mounts": [
+      {
+        "mount": {
+          "name": "Sony E"
+        }
+      },
+      {
+        "mount": {
+          "name": "Fujifilm X"
+        }
+      },
+      {
+        "mount": {
+          "name": "Micro Four Thirds"
+        }
+      },
+      {
+        "mount": {
+          "name": "Nikon Z"
+        }
+      },
+      {
+        "mount": {
+          "name": "Canon RF"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kodak-pixpro-p1",
+    "slug": "kodak-pixpro-p1",
+    "brand": "Kodak",
+    "modelName": "Kodak PIXPRO P1",
+    "gearType": "CAMERA_BODY",
+    "officialUrl": "https://kodakpixpro.com/cameras/action-sport/p1",
+    "releaseYear": 2026,
+    "releaseMonth": 9,
+    "fixedLens": "3.57mm F2 (26mm equiv.)",
+    "megapixels": "13MP",
+    "sensorType": "BSI CMOS",
+    "lcdSpec": "2.8-inch 0.92M-dot",
+    "videoResolution": "Full HD 60p",
+    "isoRange": "100-1600",
+    "hasWeatherSeal": true,
+    "batterySpec": "Built-in Li-ion 700mAh (200 shots CIPA)",
+    "dimensions": "105.5 x 63 x 22.5 mm",
+    "weightGrams": 135,
+    "ports": "USB-C",
+    "cardSlots": "1x microSD/SDHC/SDXC"
+  },
+  {
+    "id": "gopro-mission-1-pro-ils",
+    "slug": "gopro-mission-1-pro-ils",
+    "brand": "GoPro",
+    "modelName": "GoPro MISSION 1 PRO ILS",
+    "gearType": "CAMERA_BODY",
+    "officialUrl": "https://gopro.com/en/us/shop/learn-cameras/mission-1-pro-ils",
+    "releaseYear": 2026,
+    "releaseMonth": 4,
+    "mounts": [
+      {
+        "mount": {
+          "name": "Micro Four Thirds"
+        }
+      }
+    ],
+    "sensorFormat": "1-inch",
+    "megapixels": "50MP",
+    "processor": "GP3",
+    "burstSpeed": "60fps",
+    "videoResolution": "8K 60p / 4K 240p",
+    "videoColorDepth": "10-bit",
+    "logSupport": "GP-Log2",
+    "isoRange": "100-3200",
+    "lcdSpec": "2.59-inch touch OLED",
+    "batterySpec": "Enduro 2 2150mAh",
+    "cardSlots": "1x microSD",
+    "ports": "USB-C",
+    "dimensions": "89.6 x 58.7 x 46.1 mm",
+    "weightGrams": 197,
+    "hasWeatherSeal": true
   }
 ]
