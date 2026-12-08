@@ -47077,7 +47077,8 @@
     "hasOIS": true,
     "hasWeatherSeal": false,
     "hasApertureRing": false,
-    "launchPrice": 10990
+    "launchPrice": 10990,
+    "image_url": "/images/products/samsung/samsung-nx-16-50mm-f3-5-5-6-power-zoom-ed-ois.webp"
   },
   {
     "id": "samsung-nx-50-150mm-f2-8-s-ed-ois",
@@ -58416,7 +58417,8 @@
     "batterySpec": "NP-130 (470 shots)",
     "dimensions": "107.5 x 61.5 x 36.7 mm",
     "weightGrams": 255,
-    "officialUrl": "http://arch.casio.jp/dc/products/ex_fc300s/"
+    "officialUrl": "http://arch.casio.jp/dc/products/ex_fc300s/",
+    "image_url": "/images/products/casio/casio-exilim-ex-fc300s.webp"
   },
   {
     "id": "casio-exilim-ex-zr700",
