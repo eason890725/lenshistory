@@ -66503,7 +66503,8 @@
     "ports": "USB 2.0, HDMI",
     "cardSlots": "1x SD",
     "processor": "TruePic",
-    "afTargets": "Face, Animal (Dog, Cat)"
+    "afTargets": "Face, Animal (Dog, Cat)",
+    "image_url": "/images/products/om-system/olympus-stylus-tg-630-tough.webp"
   },
   {
     "id": "olympus-stylus-sh-50",
@@ -66833,7 +66834,8 @@
     "sensorType": "BSI-CMOS",
     "ports": "USB 2.0, HDMI",
     "cardSlots": "1x SD",
-    "afTargets": "Face, Animal (Dog, Cat)"
+    "afTargets": "Face, Animal (Dog, Cat)",
+    "image_url": "/images/products/om-system/olympus-sz-31mr.webp"
   },
   {
     "id": "olympus-sh-25mr",
@@ -73384,7 +73386,8 @@
     "ports": "USB 2.0",
     "cardSlots": "1x SD/SDHC/SDXC, Memory Stick Pro Duo/Pro-HG Duo",
     "releaseMonth": 1,
-    "afTargets": "Face"
+    "afTargets": "Face",
+    "image_url": "/images/products/sony/sony-cyber-shot-dsc-w810.webp"
   },
   {
     "id": "sony-cyber-shot-dsc-w830",
@@ -73688,7 +73691,8 @@
     "cardSlots": "1x microSD/SDHC/SDXC / Memory Stick Micro (Mark2)",
     "releaseMonth": 1,
     "processor": "BIONZ X",
-    "megapixels": "11.1MP"
+    "megapixels": "11.1MP",
+    "image_url": "/images/products/sony/sony-hdr-as50.webp"
   },
   {
     "id": "sony-fdr-x3000",
@@ -76510,7 +76514,8 @@
     "hasCustomButton": true,
     "dimensions": "Ø57 x 83 mm",
     "weightGrams": 212,
-    "hasWeatherSeal": true
+    "hasWeatherSeal": true,
+    "image_url": "/images/products/om-system/olympus-m-zuiko-digital-ed-12-50mm-f3-5-6-3-ez.webp"
   },
   {
     "brand": "OM System",
@@ -76537,7 +76542,8 @@
     "hasOIS": false,
     "hasApertureRing": false,
     "dimensions": "Ø56 x 9 mm",
-    "weightGrams": 22
+    "weightGrams": 22,
+    "image_url": "/images/products/om-system/olympus-body-cap-lens-15mm-f8-0.webp"
   },
   {
     "brand": "OM System",
@@ -76779,7 +76785,8 @@
     "hasWeatherSeal": false,
     "videoResolution": "Full HD 60i",
     "dimensions": "110.8 x 58.8 x 38.2 mm",
-    "weightGrams": 287
+    "weightGrams": 287,
+    "image_url": "/images/products/sony/sony-nex-5.webp"
   },
   {
     "brand": "Sony",
@@ -76813,7 +76820,8 @@
     "hasWeatherSeal": false,
     "videoResolution": "720p 30p",
     "dimensions": "117.2 x 62.6 x 33.4 mm",
-    "weightGrams": 297
+    "weightGrams": 297,
+    "image_url": "/images/products/sony/sony-nex-3.webp"
   },
   {
     "brand": "Sony",
@@ -76843,7 +76851,8 @@
     "hasOIS": false,
     "hasApertureRing": false,
     "dimensions": "Ø62 x 22.5 mm",
-    "weightGrams": 67
+    "weightGrams": 67,
+    "image_url": "/images/products/sony/sony-e-16mm-f2-8.webp"
   },
   {
     "brand": "Sony",
@@ -76938,7 +76947,8 @@
     "ports": "mini USB, mini HDMI",
     "dimensions": "109.6 x 60 x 33 mm",
     "weightGrams": 283,
-    "hasWeatherSeal": false
+    "hasWeatherSeal": false,
+    "image_url": "/images/products/sony/sony-nex-c3.webp"
   },
   {
     "brand": "Sony",
@@ -76971,7 +76981,8 @@
     "dimensions": "Ø62 x 55.5 mm",
     "weightGrams": 138,
     "retailPrice": 8880,
-    "retailPriceDate": "2026-11"
+    "retailPriceDate": "2026-11",
+    "image_url": "/images/products/sony/sony-e-30mm-f3-5-macro.webp"
   },
   {
     "brand": "Sony",
@@ -77003,7 +77014,8 @@
     "ports": "mini USB, mini HDMI",
     "dimensions": "110.8 x 58.8 x 38.2 mm",
     "weightGrams": 269,
-    "hasWeatherSeal": false
+    "hasWeatherSeal": false,
+    "image_url": "/images/products/sony/sony-nex-5n.webp"
   },
   {
     "brand": "Sony",
@@ -77038,7 +77050,8 @@
     "ports": "mini USB, mini HDMI",
     "dimensions": "119.9 x 66.9 x 42.6 mm",
     "weightGrams": 350,
-    "hasWeatherSeal": false
+    "hasWeatherSeal": false,
+    "image_url": "/images/products/sony/sony-nex-7.webp"
   },
   {
     "brand": "Sony",
@@ -77102,7 +77115,8 @@
     "weightGrams": 202,
     "hasWeatherSeal": false,
     "retailPrice": 9880,
-    "retailPriceDate": "2026-11"
+    "retailPriceDate": "2026-11",
+    "image_url": "/images/products/sony/sony-e-50mm-f1-8-oss.webp"
   },
   {
     "brand": "Sony",
@@ -77134,7 +77148,8 @@
     "dimensions": "Ø63.8 x 108 mm",
     "weightGrams": 345,
     "retailPrice": 11880,
-    "retailPriceDate": "2026-11"
+    "retailPriceDate": "2026-11",
+    "image_url": "/images/products/sony/sony-e-55-210mm-f4-5-6-3-oss.webp"
   },
   {
     "brand": "Sony",
