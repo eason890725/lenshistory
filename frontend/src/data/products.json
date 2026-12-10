@@ -78689,7 +78689,8 @@
     "retailPrice": 30400,
     "retailPriceDate": "2026-11",
     "releaseYear": 2023,
-    "releaseMonth": 3
+    "releaseMonth": 3,
+    "image_url": "/images/products/leica/leica-extender-l-1-4x.webp"
   },
   {
     "brand": "Leica",
@@ -78706,7 +78707,8 @@
     ],
     "magnification": "2.0x",
     "releaseYear": 2024,
-    "releaseMonth": 9
+    "releaseMonth": 9,
+    "image_url": "/images/products/leica/leica-extender-l-2-0x.webp"
   },
   {
     "brand": "Nikon",
@@ -80284,7 +80286,8 @@
     "dimensions": "134.2 x 44.7 x 70.9 mm",
     "weightGrams": 236,
     "releaseYear": 2025,
-    "releaseMonth": 2
+    "releaseMonth": 2,
+    "image_url": "/images/products/panasonic/panasonic-dmw-bg2.webp"
   },
   {
     "brand": "Panasonic",
@@ -80581,7 +80584,8 @@
     "releaseYear": 2017,
     "releaseMonth": 2,
     "wirelessSystem": "Radio",
-    "hasWeatherSeal": true
+    "hasWeatherSeal": true,
+    "image_url": "/images/products/sony/sony-hvl-f45rm.webp"
   },
   {
     "brand": "Canon",
@@ -81358,7 +81362,8 @@
     "weightGrams": 496,
     "dimensions": "71.5 x 76 x 206 mm",
     "releaseYear": 2024,
-    "releaseMonth": 12
+    "releaseMonth": 12,
+    "image_url": "/images/products/godox/godox-v100s.webp"
   },
   {
     "brand": "Godox",
@@ -83108,7 +83113,8 @@
     "officialUrl": "https://www.nisioptics.com/true-color-vnd-pl",
     "filterKind": "Variable ND 1-5 stops + CPL (2-in-1)",
     "releaseYear": 2026,
-    "releaseMonth": 10
+    "releaseMonth": 10,
+    "image_url": "/images/products/nisi/nisi-true-color-vnd-pl-1-5.webp"
   },
   {
     "brand": "NiSi",
@@ -83221,7 +83227,8 @@
       "sony-14mm-f1-8-gm"
     ],
     "releaseYear": 2021,
-    "releaseMonth": 11
+    "releaseMonth": 11,
+    "image_url": "/images/products/kase/kase-armour-100mm-system.webp"
   },
   {
     "brand": "Godox",
@@ -86483,7 +86490,8 @@
     "officialUrl": "https://www.nisioptics.com/jetmag-pro",
     "filterKind": "Magnetic filter system (VND 1-5, FS ND, UV/IR, CPL, Natural Night, Black Mist, diffusion, cross screen)",
     "releaseYear": 2024,
-    "releaseMonth": 10
+    "releaseMonth": 10,
+    "image_url": "/images/products/nisi/nisi-jetmag-pro.webp"
   },
   {
     "brand": "Kase",
@@ -86735,7 +86743,8 @@
     "lensMount": "Canon EF",
     "hasElectronicContacts": true,
     "releaseYear": 2019,
-    "releaseMonth": 4
+    "releaseMonth": 4,
+    "image_url": "/images/products/fringer/fringer-ef-fx-pro-ii.webp"
   },
   {
     "brand": "Fringer",
@@ -86773,7 +86782,8 @@
     "lensMount": "Canon EF",
     "hasElectronicContacts": true,
     "releaseYear": 2020,
-    "releaseMonth": 1
+    "releaseMonth": 1,
+    "image_url": "/images/products/fringer/fringer-ef-nz.webp"
   },
   {
     "brand": "Techart",
@@ -91283,7 +91293,8 @@
     "filterKind": "CPL / VND 2-5 stops / VND 6-9 stops / Big Stopper / Little Stopper",
     "filterSizes": "67-82mm",
     "releaseYear": 2021,
-    "releaseMonth": 11
+    "releaseMonth": 11,
+    "image_url": "/images/products/lee-filters/lee-elements.webp"
   },
   {
     "brand": "Cokin",
@@ -91295,7 +91306,8 @@
     "releaseYear": 2018,
     "releaseMonth": 1,
     "filterKind": "C-PL / ND1024 / NDX 2-400 / UV Protector / Clearsky",
-    "material": "Mineral glass"
+    "material": "Mineral glass",
+    "image_url": "/images/products/cokin/cokin-nuances-screw-in.webp"
   },
   {
     "brand": "Cokin",
@@ -92142,7 +92154,8 @@
     "material": "Aluminum",
     "headType": "Libec TH-X H",
     "releaseYear": 2016,
-    "releaseMonth": 9
+    "releaseMonth": 9,
+    "image_url": "/images/products/libec/libec-th-x.webp"
   },
   {
     "brand": "Libec",
@@ -94594,7 +94607,8 @@
     "weightGrams": 45,
     "dimensions": "41.5 x 41 x 32 mm",
     "releaseYear": 2025,
-    "releaseMonth": 7
+    "releaseMonth": 7,
+    "image_url": "/images/products/godox/godox-it20-c.webp"
   },
   {
     "brand": "Godox",
@@ -94720,7 +94734,8 @@
     "weightGrams": 52,
     "dimensions": "40 x 64 x 28 mm",
     "releaseYear": 2025,
-    "releaseMonth": 7
+    "releaseMonth": 7,
+    "image_url": "/images/products/godox/godox-it22-s.webp"
   },
   {
     "brand": "Godox",
@@ -94871,7 +94886,8 @@
     "weightGrams": 34,
     "dimensions": "57 x 40 x 22 mm",
     "releaseYear": 2024,
-    "releaseMonth": 12
+    "releaseMonth": 12,
+    "image_url": "/images/products/godox/godox-im22.webp"
   },
   {
     "brand": "Godox",
