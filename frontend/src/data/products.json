@@ -84294,7 +84294,8 @@
     "legSections": 5,
     "weightGrams": 980,
     "headType": "Dual 360° panorama ball head",
-    "material": "Carbon fiber"
+    "material": "Carbon fiber",
+    "image_url": "/images/products/fotopro/fotopro-x-go-carbon-e-2.webp"
   },
   {
     "brand": "Fotopro",
@@ -89034,7 +89035,8 @@
     ],
     "lensMount": "Pentax K",
     "hasElectronicContacts": false,
-    "material": "Copper aluminum alloy"
+    "material": "Copper aluminum alloy",
+    "image_url": "/images/products/k-f-concept/kf-concept-kf06-491.webp"
   },
   {
     "brand": "K&F Concept",
@@ -91261,7 +91263,8 @@
     "officialUrl": "https://en.nisioptics.com/square-nd-filters",
     "filterKind": "Square IR ND (ND4-ND1000K, 2-20 stops)",
     "filterSizes": "75mm, 100mm, 150mm, 180mm square",
-    "material": "Optical glass H-K9L (nano coating)"
+    "material": "Optical glass H-K9L (nano coating)",
+    "image_url": "/images/products/nisi/nisi-ir-nd-square.webp"
   },
   {
     "brand": "NiSi",
@@ -93318,7 +93321,8 @@
     "compatibleWith": [
       "sigma-bf"
     ],
-    "material": "Aluminum alloy"
+    "material": "Aluminum alloy",
+    "image_url": "/images/products/tilta/tilta-cage-ta-t85-a2.webp"
   },
   {
     "brand": "Tilta",
