@@ -96363,7 +96363,8 @@
     "dimensions": "105.5 x 63 x 22.5 mm",
     "weightGrams": 135,
     "ports": "USB-C",
-    "cardSlots": "1x microSD/SDHC/SDXC"
+    "cardSlots": "1x microSD/SDHC/SDXC",
+    "image_url": "/images/products/kodak/kodak-pixpro-p1.webp"
   },
   {
     "id": "gopro-mission-1-pro-ils",
